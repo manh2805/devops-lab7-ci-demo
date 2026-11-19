@@ -1,0 +1,3 @@
+Ho ten: Dang Duc Manh
+MSSV: DTC235180119
+Lab 7: Trien khai CI Pipeline voi Jenkins, Maven, Nexus & SonarQube
