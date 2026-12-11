@@ -134,6 +134,7 @@ pipeline {
 
                                 mvn -B deploy:deploy-file \
                                     -s "$MAVEN_SETTINGS" \
+                                    -Daether.connector.http.preemptiveAuth=true \
                                     -DgroupId=com.devops.lab7 \
                                     -DartifactId=ci-demo \
                                     -Dversion=1.0.0-SNAPSHOT \
